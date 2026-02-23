@@ -1,70 +1,171 @@
-# Getting Started with Create React App
+# 📝 React Blog App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and modern **Blog Application** built with **React** and **React Router**.
+Users can create, view, and delete blog posts. The project demonstrates routing, custom hooks, API calls, and component-based architecture.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+# 🚀 Features
 
-### `npm start`
+- View all blogs
+- Read individual blog posts
+- Create a new blog
+- Delete a blog
+- Custom data fetching hook
+- Client-side routing
+- Responsive modern UI
+- Loading and error handling
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# 🛠️ Tech Stack
 
-### `npm test`
+- **React**
+- **React Router DOM**
+- **JavaScript (ES6+)**
+- **CSS**
+- **JSON Server (Mock Backend)**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+# 📂 Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src
+│
+├── App.js
+├── index.js
+├── index.css
+│
+├── components
+│   ├── Navbar.js
+│   ├── BlogList.js
+│   ├── BlogDetails.js
+│   ├── Create.js
+│   └── NotFound.js
+│
+└── hooks
+    └── useFetch.js
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# ⚙️ Installation
 
-### `npm run eject`
+1. Clone the repository
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/yourusername/react-blog-app.git
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. Navigate to the project
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd react-blog-app
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. Install dependencies
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# ▶️ Running the App
 
-### Code Splitting
+Start the React app:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm start
+```
 
-### Analyzing the Bundle Size
+Start the mock backend (JSON Server):
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npx json-server --watch data/db.json --port 8000
+```
 
-### Making a Progressive Web App
+App runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+http://localhost:3000
+```
 
-### Advanced Configuration
+API runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```
+http://localhost:8000/blogs
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# 📄 Pages
 
-### `npm run build` fails to minify
+### Home
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Displays all blog posts.
+
+### Create
+
+Form to add a new blog.
+
+### Blog Details
+
+Shows the selected blog and allows deletion.
+
+### 404 Page
+
+Displayed when a route does not exist.
+
+---
+
+# 🔁 Custom Hook
+
+### useFetch
+
+Handles:
+
+- Fetching API data
+- Loading state
+- Error handling
+- Cleanup with AbortController
+
+Example:
+
+```javascript
+const { data, isPending, error } = useFetch(url);
+```
+
+---
+
+# 📚 What I Learned
+
+- React component architecture
+- React Router navigation
+- Building custom hooks
+- Fetching API data
+- CRUD operations
+- Managing loading and error states
+
+---
+
+# 🔮 Future Improvements
+
+- Edit blog feature
+- Authentication
+- Dark mode toggle
+- Database integration (MongoDB / Firebase)
+- Deploy to Vercel / Netlify
+
+---
+
+# 👨‍💻 Author
+
+Rahul
+
+---
+
+# 📜 License
+
+This project is open-source and available under the MIT License.
