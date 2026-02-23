@@ -55,13 +55,13 @@ src
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/react-blog-app.git
+git clone https://github.com/Rahu163/blogapp
 ```
 
 2. Navigate to the project
 
 ```bash
-cd react-blog-app
+cd blogapp
 ```
 
 3. Install dependencies
